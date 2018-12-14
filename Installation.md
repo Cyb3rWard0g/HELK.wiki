@@ -23,27 +23,51 @@ sudo ./helk_install.sh
 ```
 # HELK Install
 In order to make the installation of the HELK easy for everyone, the project comes with an install script named **helk_install.sh**. This script builds and runs everything you need to build and run the HELK automatically. During the installation process, the script will allow you to set up the following:
+* Set the Kibana User's password. Default user is **helk**
 * Set the HELK's IP. By default you can confirm that you want to use your HOST IP address for the HELK, unless you want to use a different one. Press \[Return\] or let the script continue on its own (30 Seconds sleep).
-* Set the HELK's License Subscription. By default the HELK has the **basic** subscription selected. You can set it to **trial** if you want. If you want to learn more about subscriptions go [here](https://www.elastic.co/subscriptions) 
-
+* Set the HELK's License Subscription. By default the HELK has the **basic** subscription selected. You can set it to **trial** if you want. If you want to learn more about subscriptions go [here](https://www.elastic.co/subscriptions)
+  * If the license is set to **trial**, HELK asks you to set the password for the **elastic** account.
 ```
+helk@ubuntu:~$ 
+helk@ubuntu:~$ ls
+HELK
+helk@ubuntu:~$ cd HELK/docker/
+helk@ubuntu:~/HELK/docker$ sudo ./helk_install.sh 
+ 
 **********************************************
 **          HELK - THE HUNTING ELK          **
 **                                          **
 ** Author: Roberto Rodriguez (@Cyb3rWard0g) **
-** HELK build version: v0.1.2-alpha08022018 **
-** HELK ELK version: 6.3.2                  **
+** HELK build version: v0.1.6-alpha12132018 **
+** HELK ELK version: 6.5.3                  **
 ** License: GPL-3.0                         **
 **********************************************
  
 [HELK-INSTALLATION-INFO] HELK being hosted on a Linux box
-[HELK-INSTALLATION-INFO] Available Memory: 15
-[HELK-INSTALLATION-INFO] Available Disk: 30		
+[HELK-INSTALLATION-INFO] Available Memory: 10
+[HELK-INSTALLATION-INFO] Available Disk: 67		
+[HELK-INSTALLATION-INFO] Checking distribution list and product version
+[HELK-INSTALLATION-INFO] You're using ubuntu version xenial
+ 
+*****************************************************
+*      HELK - Docker Compose Build Choices          *
+*****************************************************
+ 
+1. KAFKA + KSQL + ELK + NGNIX + ELASTALERT                   
+2. KAFKA + KSQL + ELK + NGNIX + ELASTALERT + SPARK + JUPYTER 
+ 
+Enter build choice [ 1 - 2] 1
+[HELK-INSTALLATION-INFO] Set HELK elastic subscription (basic or trial). Default value is basic: basic
+[HELK-INSTALLATION-INFO] Set HELK Kibana UI Password: newpassword
+[HELK-INSTALLATION-INFO] Verify HELK Kibana UI Password: newpassword
+[HELK-INSTALLATION-INFO] htpasswd is not installed
+[HELK-INSTALLATION-INFO] Installing htpasswd ..
 [HELK-INSTALLATION-INFO] Obtaining current host IP..
-[HELK-INSTALLATION-INFO] Set HELK IP. Default value is your current IP: 192.168.1.208
-[HELK-INSTALLATION-INFO] Set HELK License. Default value is basic: basic
-[HELK-INSTALLATION-INFO] HELK IP set to 192.168.1.208
-[HELK-INSTALLATION-INFO] HELK License set to basic
+[HELK-INSTALLATION-INFO] Set HELK IP. Default value is your current IP: 192.168.64.138
+[HELK-INSTALLATION-INFO] HELK IP set to 192.168.64.138
+[HELK-INSTALLATION-INFO] HELK elastic subscription set to basic
+[HELK-INSTALLATION-INFO] Docker is not installed
+[HELK-INSTALLATION-INFO] Installing docker via convenience script..
 ....
 ......
 ```
