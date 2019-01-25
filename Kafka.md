@@ -64,9 +64,9 @@ Kafka automatically creates 3 topics:
 | filebeat | Topic that stores OSQuery data |
 
 # How-To
-* Check Kafka topic ingestion
-* Check Winlogbeat shipping logs
-* Update Kafka Broker IP
+* [Check Kafka topic ingestion](https://github.com/Cyb3rWard0g/HELK/wiki/Check-Kafka-topic-ingestion)
+* [Check Winlogbeat shipping logs](https://github.com/Cyb3rWard0g/HELK/wiki/Check-Winlogbeat-shipping-logs)
+* [Update Kafka Broker IP](https://github.com/Cyb3rWard0g/HELK/wiki/Update-Kafka-Broker-IP)
 
 # References
 * [Kafka Producer API](http://kafka.apache.org/documentation.html#producerapi)
