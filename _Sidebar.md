@@ -12,5 +12,5 @@
 ## How-To
 ### Kafka
 * [Check Kafka topic ingestion](https://github.com/Cyb3rWard0g/HELK/wiki/Check-Kafka-topic-ingestion)
-* [Check Winlogbeat shipping logs](https://github.com/Cyb3rWard0g/HELK/wiki/Check-Winlogbeat-shipping-logs)
+* [Check Winlogbeat shipping](https://github.com/Cyb3rWard0g/HELK/wiki/Check-Winlogbeat-shipping)
 * [Update Kafka Broker IP](https://github.com/Cyb3rWard0g/HELK/wiki/Update-Kafka-Broker-IP)
