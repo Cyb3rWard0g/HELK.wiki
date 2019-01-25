@@ -1,14 +1,14 @@
-# [Introduction](https://github.com/Cyb3rWard0g/HELK/wiki)
+## [Introduction](https://github.com/Cyb3rWard0g/HELK/wiki)
 
-# [Architecture Overview](https://github.com/Cyb3rWard0g/HELK/wiki/Architecture-Overview)
+## [Architecture](https://github.com/Cyb3rWard0g/HELK/wiki/Architecture-Overview)
   * [Kafka](https://github.com/Cyb3rWard0g/HELK/wiki/Kafka)
   * [Logstash](https://github.com/Cyb3rWard0g/HELK/wiki/Logstash)
   * [Elasticsearch](https://github.com/Cyb3rWard0g/HELK/wiki/Elasticsearch)
   * [Kibana](https://github.com/Cyb3rWard0g/HELK/wiki/Kibana)
   * [Spark](https://github.com/Cyb3rWard0g/HELK/wiki/Spark)
 
-# [Installation](https://github.com/Cyb3rWard0g/HELK/wiki/Installation)
+## [Installation](https://github.com/Cyb3rWard0g/HELK/wiki/Installation)
 
-# HOW-TO
-## Kafka
+## How-To
+### Kafka
 * [Check Kafka topic ingestion](https://github.com/Cyb3rWard0g/HELK/wiki/Check-Kafka-topic-ingestion)
