@@ -7,4 +7,6 @@
   * [Spark](https://github.com/Cyb3rWard0g/HELK/wiki/Spark)
 * [Installation](https://github.com/Cyb3rWard0g/HELK/wiki/Installation)
 
-**HOW-TO
+# HOW-TO
+* Kafka
+  * [Check Kafka topic ingestion](https://github.com/Cyb3rWard0g/HELK/wiki/Check-Kafka-topic-ingestion)
