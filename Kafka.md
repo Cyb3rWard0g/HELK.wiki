@@ -7,7 +7,7 @@ Producers publish data to the topics of their choice. The producer is responsibl
 
 HELK currently accepts data sent to a few topics such as `winlogbeat` for Windows systems and `filebeat` for Linux or OSX systems. From a Windows perspective, it is common to have **Winlogbeat** (Log Shipper/Producer) installed on all the endpoints. However, it is recommended to use solutions such as [Windows Event Forwarding (WEF)](https://docs.microsoft.com/en-us/windows/security/threat-protection/use-windows-event-forwarding-to-assist-in-intrusion-detection) servers to collect and centralize your logs, and then have Winlogbeat or NXlog installed on them to ship the logs to your HELK Kafka broker.
 
-When using **WInlogbeat** you can use the following config:
+When using **Winlogbeat** you can use the following config:
 ```
 winlogbeat.event_logs:
   - name: Application
