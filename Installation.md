@@ -1,4 +1,4 @@
-# Requirement (Please Read Carefully)
+# Requirements (Please Read Carefully)
 * **OS Name:**
   * Ubuntu 16.04 (preferred) 
   * HELK uses the official Docker Community Edition (CE) bash script (Edge Version) to install Docker for you. The Docker CE Edge script supports the following distros: **ubuntu**, **debian**, **raspbian**, **centos**, and **fedora**.
