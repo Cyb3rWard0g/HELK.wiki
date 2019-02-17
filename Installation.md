@@ -7,7 +7,7 @@
 * **Processor/OS Architecture:** 64-bit also known as x64, x86_64, AMD64 and Intel 64.
 * **Network Connection:** NAT or Bridge
 * **RAM:** There are two options
-  * **Option 1: 5GB** for the most common install. Includes `log ingest, Kafka, Logstash, Kibana, Elasticsearch, and ElastAlert`
+  * **Option 1: 5GB** for the most common install. Includes `log ingest, Kafka, KSQL, Logstash, Kibana, Elasticsearch, and ElastAlert`
   * **Option 2: 8GB** for everything of `Option 1 plus Spark, GraphFrames, Jupyter Notebooks`.
 * **Cores:** 4 (minimum)
 * **Disk:** 25GB for testing purposes and 100GB+ for production (minimum)
