@@ -1,4 +1,4 @@
-# Requirements
+# Requirement (Please Read Carefully)
 * **OS Name:**
   * Ubuntu 16.04 (preferred) 
   * HELK uses the official Docker Community Edition (CE) bash script (Edge Version) to install Docker for you. The Docker CE Edge script supports the following distros: **ubuntu**, **debian**, **raspbian**, **centos**, and **fedora**.
@@ -6,12 +6,16 @@
   * If you have Docker & Docker-Compose already installed in your system, make sure you uninstall them to avoid old incompatible version. Let HELK use the official Docker CE Edge script execution to install Docker. 
 * **Processor/OS Architecture:** 64-bit also known as x64, x86_64, AMD64 and Intel 64.
 * **Network Connection:** NAT or Bridge
-* **RAM:** 12GB (minimum)
+* **RAM:** There are two options
+  * **Option 1: 5GB** for the most common install. Includes `log ingest, Kafka, Logstash, Kibana, Elasticsearch, and ElastAlert`
+  * **Option 2: 8GB** for everything of `Option 1 plus Spark, GraphFrames, Jupyter Notebooks`.
 * **Cores:** 4 (minimum)
-* **Disk:** 30gb for testing purposes and 100gb+ for production (minimum)
+* **Disk:** 25GB for testing purposes and 100GB+ for production (minimum)
 * **Applications:**
   * Docker: 18.06.1-ce+ & Docker-Compose (HELK INSTALLS THIS FOR YOU)
-  * Winlogbeat running on your endpoints. You can install Winlogbeat by following one of [@Cyb3rWard0g](https://twitter.com/Cyb3rWard0g) posts [here](https://cyberwardog.blogspot.com/2017/02/setting-up-pentesting-i-mean-threat_87.html). Make sure you use the [winlogbeat config](https://github.com/Cyb3rWard0g/HELK/blob/master/winlogbeat/winlogbeat.yml) recommended by the HELK since it uses the [Kafka output plugin](https://www.elastic.co/guide/en/beats/winlogbeat/current/kafka-output.html) and it is already pointing to the right ports with recommended options. You will just have to add your HELK's IP address. 
+  * Winlogbeat running on your endpoints or centralized WEF server (that your endpoints are forwarding to).
+    * You can install Winlogbeat by following one of [@Cyb3rWard0g](https://twitter.com/Cyb3rWard0g) posts [here](https://cyberwardog.blogspot.com/2017/02/setting-up-pentesting-i-mean-threat_87.html).
+   * [Winlogbeat config](https://github.com/Cyb3rWard0g/HELK/blob/master/winlogbeat/winlogbeat.yml) recommended by the HELK since it uses the [Kafka output plugin](https://www.elastic.co/guide/en/beats/winlogbeat/current/kafka-output.html) and it is already pointing to the right ports with recommended options. You will just have to add your HELK's IP address. 
 # HELK Download
 Run the following commands to clone the HELK repo via git.
 ```
