@@ -1,6 +1,6 @@
 You can use KSQL CLI to connect to the HELK's KSQL Server from a different system. You will have to download the  self-managed software Confluent platform and then run `KSQL`
 
-* Download the self-managed software Confluent platform from in a `.tar.gz` format : https://www.confluent.io/download/#popup_form_3109
+* Download the self-managed software Confluent platform in a `.tar.gz` format from: https://www.confluent.io/download/#popup_form_3109
 * Decompress the folder:
 ```
 Robertos-MBP:~ wardog$ 
