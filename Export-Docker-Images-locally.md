@@ -75,6 +75,6 @@ drwxrwxr-x 9 helk helk       4096 Feb 24 21:01 HELK
 -rw------- 1 root root  587616768 Feb 25 03:08 helk-spark-master.tar
 -rw------- 1 root root  587616768 Feb 25 03:05 helk-spark-worker.tar
 -rw------- 1 root root  395854848 Feb 25 03:08 helk-zookeeper.tar
--rw------- 1 root root 2254629888 Feb 25 02:56 jupyter.tar
+
 helk@ubuntu:~$
 ```
