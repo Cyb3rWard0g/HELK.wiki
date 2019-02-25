@@ -18,3 +18,4 @@
 
 ### Docker
 * [Export Docker Images Locally](https://github.com/Cyb3rWard0g/HELK/wiki/Export-Docker-Images-locally)
+* [Load Local Docker Images](https://github.com/Cyb3rWard0g/HELK/wiki/Load-Local-Docker-Images)
