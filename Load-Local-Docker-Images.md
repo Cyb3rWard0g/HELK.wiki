@@ -3,7 +3,7 @@ If you followed [this document](https://github.com/Cyb3rWard0g/HELK/wiki/Export-
 Copy images to the isolated (10.0.10.102) system
 
 ```
-NO-NISOLATED@helk:~$ for f in /home/helk/*.tar; do scp $f helk@10.0.10.102:/tmp/
+NO-NISOLATED@helk:~$ for f in /home/helk/*.tar; do scp $f helk@10.0.10.102:/tmp/; done
 
 helk-spark-worker.tar  100%  560MB  24.4MB/s   00:23    
 helk-ksql-server.tar   100%  502MB  29.5MB/s   00:17    
