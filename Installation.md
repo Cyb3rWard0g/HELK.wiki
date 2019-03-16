@@ -220,7 +220,7 @@ HELK KIBANA USER: helk
 HELK KIBANA PASSWORD: hunting
 HELK SPARK MASTER UI: http://192.168.64.138:8080
 HELK JUPYTER SERVER URL: http://192.168.64.138/jupyter
-HELK JUPYTER CURRENT TOKEN: 1cca91b206bbed73333e08f066f7acaaf76fd5e3f16fe6d1
+HELK JUPYTER CURRENT TOKEN: e8e83f5c9fe93882a970ce352d566adfb032b0975549449c
 HELK ZOOKEEPER: 192.168.64.138:2181
 HELK KSQL SERVER: 192.168.64.138:8088
  
@@ -252,10 +252,15 @@ HELK now comes with a Jupyter notebok server that spawns a Jupyter lab extension
 
 Use the HELK JUPYTER SERVER URL and you will get the following prompt
 
-[[https://github.com/Cyb3rWard0g/HELK/raw/master/resources/images/JUPYTER-Login.png]]
+[[https://github.com/Cyb3rWard0g/HELK/raw/master/resources/images/JUPYTER-login.png]]
  
+You will then be sent to the Jupyter Lab menu:
 
-[[https://github.com/Cyb3rWard0g/HELK/raw/master/resources/images/JUPYTERHUB-SparkContext.png]]
+[[https://github.com/Cyb3rWard0g/HELK/raw/master/resources/images/JUPYTER-menu.png]]
+
+You can double-click on one of the notebooks and start playing with them:
+
+[[https://github.com/Cyb3rWard0g/HELK/raw/master/resources/images/JUPYTER-notebook.png]]
 
 
 I hope this document was helpful to deploy your own HELK. Let us know if you have any questions or if you think that this document can be improved. Feel free to create an **issue** for updates to this procedure. A more detailed **HOW-TO** will be developed soon to go into more details of how to use all the HELK components. 
