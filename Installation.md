@@ -6,9 +6,11 @@
   * If you have Docker & Docker-Compose already installed in your system, make sure you uninstall them to avoid old incompatible version. Let HELK use the official Docker CE Edge script execution to install Docker. 
 * **Processor/OS Architecture:** 64-bit also known as x64, x86_64, AMD64 and Intel 64.
 * **Network Connection:** NAT or Bridge
-* **RAM:** There are two options
-  * **Option 1: 5GB** for the most common install. Includes `log ingest, Kafka, KSQL, Logstash, Kibana, Elasticsearch, and ElastAlert`
-  * **Option 2: 8GB** for everything of `Option 1 plus Spark, GraphFrames, Jupyter Notebooks`.
+* **RAM:** There are four options, and the following are minimum requirements, include more if you.
+  * **Option 1: 5GB** includes `KAFKA + KSQL + ELK + NGNIX.`
+  * **Option 2: 5GB** includes `KAFKA + KSQL + ELK + NGNIX + ELASTALERT`
+  * **Option 3: 7GB** includes `KAFKA + KSQL + ELK + NGNIX + SPARK + JUPYTER`.
+  * **Option 4: 8GB** includes `KAFKA + KSQL + ELK + NGNIX + SPARK + JUPYTER + ELASTALERT`.
 * **Cores:** 4 (minimum)
 * **Disk:** 25GB for testing purposes and 100GB+ for production (minimum)
 * **Applications:**
