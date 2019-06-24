@@ -6,7 +6,7 @@
   * If you have Docker & Docker-Compose already installed in your system, make sure you uninstall them to avoid old incompatible version. Let HELK use the official Docker CE Edge script execution to install Docker. 
 * **Processor/OS Architecture:** 64-bit also known as x64, x86_64, AMD64 and Intel 64.
 * **Network Connection:** NAT or Bridge
-* **RAM:** There are four options, and the following are minimum requirements, include more if you.
+* **RAM:** There are four options, and the following are minimum requirements, include more if you are able.
   * **Option 1: 5GB** includes `KAFKA + KSQL + ELK + NGNIX.`
   * **Option 2: 5GB** includes `KAFKA + KSQL + ELK + NGNIX + ELASTALERT`
   * **Option 3: 7GB** includes `KAFKA + KSQL + ELK + NGNIX + SPARK + JUPYTER`.
