@@ -7,8 +7,8 @@ Heap can be set one of four ways, as detailed below.
 
 #### 1) Allow HELK to calculate how much to assign.  
 This is based on the available memory and variables shown in the code block below.  
-It is important to note this is based on `available memory`, not the amount of memory the host has.  
-An example to show why this is important to understand.. If you have a 100GB RAM server, but the server is actively using 90GBs of RAM - then you will NOT get the max 32GB heap/memory for elasticsearch.
+It very important to note `available memory`, not the amount of memory the host has.  
+An example to show why this is critical to understand.. If you have a 100GB RAM server, but the server is actively using 90GBs of RAM - then you will NOT get the max 31GB heap/memory for elasticsearch. In this example you would actually end up getting roughly 3 GBs for the heap. Because, with only 10 GBs of available/free memory, it could cause drastic issues to lock up all of the remaining memory!
 ```
 if available memory >= 1000 MBs and <= 5999 MBs:
   then set to 1400 MBs
@@ -28,12 +28,13 @@ else:
 `#-Xmx`  
 Then make sure to restart elasticsearch.  
 **Always set the min and max JVM heap size to the same value  
-Also, will be restarting elasticsearch. Therefore your cluster would temporarily be down as the elasticsearch service/database is coming back online**  
+Also, you will be restarting elasticsearch. Therefore your cluster will temporarily be down as the elasticsearch service/database is coming back online**  
 Here is an example of how to perform the above:
 ```
 # Edit the file jvm file
 sudo nano HELK/docker/helk-elasticsearch/config/jvm.options
-# Resulting lines (as mentioned that you should edit from above) should look something like the following if you wanted to set the heap to 16GBs
+# Resulting lines (as mentioned that you should edit from above)
+# should look something like the following if you wanted to set the heap to 16GBs
 -Xms16g
 -Xmx16g
 # Restart elasticsearch
@@ -41,15 +42,16 @@ docker restart helk-elasticsearch
 ```
 
 #### 3) Add `ES_JAVA_OPTS` to the docker config file
-Which docker config file to use is shown later. You will add this value under `services.helk-elasticsearch.environment`
+Which docker config file to use is shown later.  
+You will add this value under `services.helk-elasticsearch.environment`. 
 Example, if I used the option for ELK + Kafka with no license and no alerting and I wanted to set the heap to 16GBs  
 Then I would edit `HELK/docker/helk-kibana-analysis-basic.yml` and add the following line under the environment seciton:  
 `- "ES_JAVA_OPTS=-Xms16g -Xmx16g"`  
 Then make sure rebuild the elasticsearch docker container.  
 **Always set the min and max JVM heap size to the same value  
-Also, you will be restarting elasticsearch. Therefore your cluster would temporarily be down as the elasticsearch service/database is coming back online**  
-**Note if you are using trail license you will need to set your ELASTIC_PASSWORD and KIBANA_UI_PASSWORD variables (and logstash password if applicable)**  
-Here is an example of how to perform the above:
+Also, you will be restarting elasticsearch. Therefore your cluster will temporarily be down as the elasticsearch service/database is coming back online**  
+**Note if you are using (elastic) license you will need to set your ELASTIC_PASSWORD and KIBANA_UI_PASSWORD variables (and logstash password if applicable)**  
+Here is how to perform the above:
 ```
 # Example config (only showing the beginning lines) Note, that these settings may not match your config exactly, but that the important thing is to have the value under the environment section
 version: '3.5'
@@ -89,7 +91,8 @@ services:
 ```
 
 #### 4) Set at run time using custom bash variable
-Example bash variable such as `export ES_JAVA_OPTS="-Xms16g -Xmx16g"`
-Then run the following using your own docker config file
+Example bash variable such as. 
+`export ES_JAVA_OPTS="-Xms16g -Xmx16g"`
+Then run the following using your own docker config file. 
 `docker-compose -f $PlaceDockerConfigFileNameHere up --build -d`  
-**Only use this option if your explicitly need to and know what you getting into to ;)**
+**Only use this option if you explicitly need to. Please know what your getting into to ;)**
