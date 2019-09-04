@@ -23,7 +23,9 @@ else:
     set to available memory in GBs
 ```
 
-#### 2) Set your own defined heap in `HELK/docker/helk-elasticsearch/config/jvm.options` by editing the following two lines that begin with  
+#### 2) Set your own heap
+In order to define your own heap settings, in the file `HELK/docker/helk-elasticsearch/config/jvm.options`
+edit the following two lines that begin with  
 `#-Xms`  
 `#-Xmx`  
 Then make sure to restart elasticsearch.  
