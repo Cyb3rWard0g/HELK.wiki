@@ -4,7 +4,9 @@
   * HELK uses the official Docker Community Edition (CE) bash script (Edge Version) to install Docker for you. The Docker CE Edge script supports the following distros: **ubuntu**, **debian**, **raspbian**, **centos**, and **fedora**.
   * You can see the specific distro versions supported in the script [here](https://get.docker.com/).
   * If you have Docker & Docker-Compose already installed in your system, make sure you uninstall them to avoid old incompatible version. Let HELK use the official Docker CE Edge script execution to install Docker. 
-* **Processor/OS Architecture:** 64-bit also known as x64, x86_64, AMD64 and Intel 64.
+* **Processor/OS Architecture:**
+  * 64-bit also known as x64, x86_64, AMD64 and Intel 64.
+  * FYI: old processors don't supports SSE3 instructions to start ML on elasticsearch. Since version 6.1 Elastic has been compiling the ML programs on the assumption that SSE4.2 instructions are available (See: https://github.com/Cyb3rWard0g/HELK/issues/321 and https://discuss.elastic.co/t/failed-to-start-machine-learning-on-elasticsearch-7-0-0/178216/7)
 * **Network Connection:** NAT or Bridge
 * **RAM:** There are four options, and the following are minimum requirements (include more if you are able).
   * **Option 1: 5GB** includes `KAFKA + KSQL + ELK + NGNIX.`
