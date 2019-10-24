@@ -11,11 +11,13 @@ It’s very important to note `available memory`, not the amount of memory the h
 An example to show why this is critical to understand.. If you have a 100GB RAM server, but the server is actively using 90GBs of RAM - then you will NOT get the max 31GB heap/memory for elasticsearch. In this example you would actually end up getting roughly 3 GBs for the heap. Because, with only 10 GBs of available/free memory, it could cause drastic issues to lock up all of the remaining memory!
 ```
 if available memory >= 1000 MBs and <= 5999 MBs:
-  then set to 1400 MBs
-else if available memory => 6000 MBs and <= 12999 MBs:
+  then set to 2000 MBs
+else if available memory => 6000 MBs and <= 8999 MBs:
   then set to 3200 MBs
+else if available memory => 9000 MBs and <= 12999 MBs:
+  then set to 5000 MBs
 else if available memory => 13000 MBs and <= 16000 MBs:
-  then set to 6500 MBs
+  then set to 7100 MBs
 else:
   if available memory => 31 GBs:
     then set to 31 GBs
