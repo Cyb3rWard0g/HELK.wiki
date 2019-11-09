@@ -2,8 +2,18 @@
 [[https://github.com/Cyb3rWard0g/HELK/raw/master/resources/images/ELASTICSEARCH-Design.png]]
 
 # Settings
-## HELK's Heap Size
-Heap can be set one of four ways, as detailed below.
+## HELK's Elasticsearch Heap Size
+Elasticsearch uses heap, which can more specifically be referred to as memory/RAM, in order to perform various functions.  
+A list of some of the functions this heap/memory does is as follows (keep in mind this is not an exhaustive list):
+- Keep track of indexes
+- When aggregations are run
+- When certain searches are ran such as calculating 
+- Keep track of offsets of the tokens/terms of indexed values (aka events/logs/data)
+
+As you can see, heap and the amount of it is important in a healthy setup. The HELK installation process uses various functions to try to set the "perfect" amount of heap, however there are thousands of variables in all the different ways people use/install HELK.  
+Therefore, we are unable to account for them all and thus our logic will never be perfect and unfortunately may not work best for you. However, we have given you an ability to set your own heap and we have described the logic if you choose to let HELK determine what to set it.  
+
+Heap can and or is set one of four ways, as detailed below.
 
 #### 1) Allow HELK to calculate how much to assign.  
 This is based on the available memory and variables shown in the code block below.  
