@@ -30,7 +30,7 @@ The HELK broker has its own `server.properties` file. You can find it [here](htt
 Kafka needs ZooKeeper to work efficiently in the cluster. Kafka uses Zookeeper to do leadership election of Kafka Broker and Topic Partition pairs. Kafka uses Zookeeper to manage service discovery for Kafka Brokers that form the cluster. Zookeeper sends changes of the topology to Kafka, so each node in the cluster knows when a new broker joined, a Broker died, a topic was removed or a topic was added, etc. Zookeeper provides an in-sync view of Kafka Cluster configuration.
 
 ## HELK Kafka Topics
-Kafka automatically creates 3 topics:
+Kafka automatically creates multiple topics:
 
 | topic | Description | 
 |--------|---------|
@@ -39,6 +39,7 @@ Kafka automatically creates 3 topics:
 | winsysmon | Topic used for Logstash to send transformed/parsed Windows Sysmon event data back.  |
 | winsecurity | topic used for Logstash to send transformed/parsed Windows security event data back. |
 | filebeat | Topic that stores OSQuery data |
+| zeek | Topic that stores Zeek(formerly Bro) data |
 
 # How-To
 * [Check Kafka topic ingestion](https://github.com/Cyb3rWard0g/HELK/wiki/Check-Kafka-topic-ingestion)
