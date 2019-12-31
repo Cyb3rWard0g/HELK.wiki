@@ -6,15 +6,14 @@
   * If you have Docker & Docker-Compose already installed in your system, make sure you uninstall them to avoid old incompatible version. Let HELK use the official Docker CE Edge script execution to install Docker. 
 * **Processor/OS Architecture:**
   * 64-bit also known as x64, x86_64, AMD64 and Intel 64.
-  * Minimum of 4 cores (whether logical or physical)
   * FYI: old processors don't supports SSE3 instructions to start ML on elasticsearch. Since version 6.1 Elastic has been compiling the ML programs on the assumption that SSE4.2 instructions are available (See: https://github.com/Cyb3rWard0g/HELK/issues/321 and https://discuss.elastic.co/t/failed-to-start-machine-learning-on-elasticsearch-7-0-0/178216/7)
+* **Cores:** Minimum of 4 cores (whether logical or physical)
 * **Network Connection:** NAT or Bridge
 * **RAM:** There are four options, and the following are minimum requirements (include more if you are able).
   * **Option 1: 5GB** includes `KAFKA + KSQL + ELK + NGNIX.`
   * **Option 2: 5GB** includes `KAFKA + KSQL + ELK + NGNIX + ELASTALERT`
   * **Option 3: 7GB** includes `KAFKA + KSQL + ELK + NGNIX + SPARK + JUPYTER`.
   * **Option 4: 8GB** includes `KAFKA + KSQL + ELK + NGNIX + SPARK + JUPYTER + ELASTALERT`.
-* **Cores:** 4 (minimum)
 * **Disk:** 25GB for testing purposes and 100GB+ for production (minimum)
 * **Applications:**
   * Docker: 18.06.1-ce+ & Docker-Compose (HELK INSTALLS THIS FOR YOU)
