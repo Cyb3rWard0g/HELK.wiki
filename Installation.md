@@ -1,14 +1,19 @@
 # Requirements (Please Read Carefully)
-* **OS Name:**
-  * Ubuntu 18.04 (preferred) 
+* **Operating System & Docker:**
+  * Ubuntu 18.04 (preferred). However, Ubuntu 16 will work. Additionally, CentOS will work (with our without SELinux enable), documentation is yet to come - so use CentOS at your own expense at the moment. However, open a GitHub issue and we will try to help until it is officially documented/supported
   * HELK uses the official Docker Community Edition (CE) bash script (Edge Version) to install Docker for you. The Docker CE Edge script supports the following distros: **ubuntu**, **debian**, **raspbian**, **centos**, and **fedora**.
   * You can see the specific distro versions supported in the script [here](https://get.docker.com/).
   * If you have Docker & Docker-Compose already installed in your system, make sure you uninstall them to avoid old incompatible version. Let HELK use the official Docker CE Edge script execution to install Docker. 
 * **Processor/OS Architecture:**
-  * 64-bit also known as x64, x86_64, AMD64 and Intel 64.
-  * FYI: old processors don't supports SSE3 instructions to start ML on elasticsearch. Since version 6.1 Elastic has been compiling the ML programs on the assumption that SSE4.2 instructions are available (See: https://github.com/Cyb3rWard0g/HELK/issues/321 and https://discuss.elastic.co/t/failed-to-start-machine-learning-on-elasticsearch-7-0-0/178216/7)
+  * 64-bit also known as x64, x86_64, AMD64 or Intel 64.
+  * FYI: old processors don't support SSE3 instructions to start ML (Machine Learning) on elasticsearch. Since version 6.1 Elastic has been compiling the ML programs on the assumption that SSE4.2 instructions are available (See: https://github.com/Cyb3rWard0g/HELK/issues/321 and https://discuss.elastic.co/t/failed-to-start-machine-learning-on-elasticsearch-7-0-0/178216/7)
 * **Cores:** Minimum of 4 cores (whether logical or physical)
 * **Network Connection:** NAT or Bridge
+  * IP version 4 address. IPv6 has not been tested yet.
+  * Internet access
+  * If using a proxy, documentation is yet to come - so use a proxy at your own expense. However, open a GitHub issue and we will try to help until it is officially documented/supported.
+  * If using a VM then NAT or Bridge will work.
+  * List of required domains/IPs will be listed in future documentation.
 * **RAM:** There are four options, and the following are minimum requirements (include more if you are able).
   * **Option 1: 5GB** includes `KAFKA + KSQL + ELK + NGNIX.`
   * **Option 2: 5GB** includes `KAFKA + KSQL + ELK + NGNIX + ELASTALERT`
