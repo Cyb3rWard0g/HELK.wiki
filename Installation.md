@@ -1,6 +1,6 @@
 # Requirements (Please Read Carefully)
 * **Operating System & Docker:**
-  * Ubuntu 18.04 (preferred). However, Ubuntu 16 will work. Additionally, CentOS will work (with our without SELinux enable), documentation is yet to come - so use CentOS at your own expense at the moment. However, open a GitHub issue and we will try to help until it is officially documented/supported
+  * Ubuntu 18.04 (preferred). However, Ubuntu 16 will work. CentOS is not fully supported but some have been able to get it to work, documentation is yet to come - so use CentOS at your own expense at the moment. However, open a GitHub issue but we cant promise we can help.
   * HELK uses the official Docker Community Edition (CE) bash script (Edge Version) to install Docker for you. The Docker CE Edge script supports the following distros: **ubuntu**, **debian**, **raspbian**, **centos**, and **fedora**.
   * You can see the specific distro versions supported in the script [here](https://get.docker.com/).
   * If you have Docker & Docker-Compose already installed in your system, make sure you uninstall them to avoid old incompatible version. Let HELK use the official Docker CE Edge script execution to install Docker. 
