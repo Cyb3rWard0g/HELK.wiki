@@ -2,7 +2,8 @@
 * **Operating System:**
   * Ubuntu 18.04 (preferred)
   * Ubuntu 16
-  * CentOS 7 and 8 are currently in Beta support, so open a GitHub issue if you run into any issues and we will help as we can.
+  * CentOS 7
+  * CentOS 8
 * **Docker:**
   * HELK uses the official Docker Community Edition (CE) bash script (Edge Version) to install Docker for you. The Docker CE Edge script supports the following distros: **ubuntu**, **debian**, **raspbian**, **centos**, and **fedora**.
   * You can see the specific distro versions supported in the script [here](https://get.docker.com/).
