@@ -1,6 +1,9 @@
 # Requirements (Please Read Carefully)
-* **Operating System & Docker:**
-  * Ubuntu 18.04 (preferred). However, Ubuntu 16 will work. CentOS is in Beta support, so open a GitHub issue if you run into any issues and we will help as we can.
+* **Operating System:**
+  * Ubuntu 18.04 (preferred)
+  * Ubuntu 16
+  * CentOS 7 and 8 are supported as Beta, so open a GitHub issue if you run into any issues and we will help as we can.
+* **Docker:**
   * HELK uses the official Docker Community Edition (CE) bash script (Edge Version) to install Docker for you. The Docker CE Edge script supports the following distros: **ubuntu**, **debian**, **raspbian**, **centos**, and **fedora**.
   * You can see the specific distro versions supported in the script [here](https://get.docker.com/).
   * If you have Docker & Docker-Compose already installed in your system, make sure you uninstall them to avoid old incompatible version. Let HELK use the official Docker CE Edge script execution to install Docker. 
@@ -10,16 +13,16 @@
 * **Cores:** Minimum of 4 cores (whether logical or physical)
 * **Network Connection:** NAT or Bridge
   * IP version 4 address. IPv6 has not been tested yet.
-  * Internet access
   * If using a proxy, documentation is yet to come - so use a proxy at your own expense. However, open a GitHub issue and we will try to help until it is officially documented/supported.
   * If using a VM then NAT or Bridge will work.
-  * List of required domains/IPs will be listed in future documentation.
+  * Internet access
+    * List of required domains/IPs will be listed in future documentation.
 * **RAM:** There are four options, and the following are minimum requirements (include more if you are able).
   * **Option 1: 5GB** includes `KAFKA + KSQL + ELK + NGNIX.`
   * **Option 2: 5GB** includes `KAFKA + KSQL + ELK + NGNIX + ELASTALERT`
   * **Option 3: 7GB** includes `KAFKA + KSQL + ELK + NGNIX + SPARK + JUPYTER`.
   * **Option 4: 8GB** includes `KAFKA + KSQL + ELK + NGNIX + SPARK + JUPYTER + ELASTALERT`.
-* **Disk:** 25GB for testing purposes and 100GB+ for production (minimum)
+* **Disk:** 20GB for testing purposes and 100GB+ for production (minimum)
 * **Applications:**
   * Docker: 18.06.1-ce+ & Docker-Compose (HELK INSTALLS THIS FOR YOU)
   * [Winlogbeat](https://www.elastic.co/downloads/beats/winlogbeat) running on your endpoints or centralized WEF server (that your endpoints are forwarding to).
