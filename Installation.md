@@ -44,7 +44,7 @@ In order to make the installation of the HELK easy for everyone, the project com
   * If the license is set to **trial**, HELK asks you to set the password for the **elastic** account.
 
 **To install HELK:**  
-Change your current directory location to the new HELK directory, and run the **helk_install.sh** bash script as root.
+Change your current directory location to the new HELK directory, and run the **helk_install.sh** bash script as shown:
 ```
 cd HELK/docker
 sudo ./helk_install.sh
